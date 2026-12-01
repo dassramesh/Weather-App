@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A clean weather dashboard with live weather updates and forecasts.">
+    <title>Weatherly | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="topbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-cloud-sun"></i>
+                Weatherly
+            </a>
+            <span class="live-status">
+                <span class="status-dot"></span>
+                Live Weather
+            </span>
+        </header>
+
+        <section class="welcome">
+            <p class="eyebrow">WEATHER DASHBOARD</p>
+            <h1>Check the weather<br>wherever you are.</h1>
+            <p class="subtitle">Get current conditions and a simple forecast for any city.</p>
+        </section>
+
+        <section class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <input
+                    type="text"
+                    class="search-bar"
+                    placeholder="Search for a city..."
+                    aria-label="Enter city name"
+                >
+                <button class="search-btn" aria-label="Search weather">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </button>
+            </div>
+            <p class="message" role="status">Try searching for Bengaluru, London or Tokyo.</p>
+        </section>
+
+        <section class="weather loading">
+
+            <div class="weather-heading">
+                <div>
+                    <p class="section-label">CURRENT WEATHER</p>
+                    <h2 class="city">Bengaluru, India</h2>
+                    <p class="date">Your local weather</p>
+                </div>
+                <span class="weather-badge">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    Today
+                </span>
+            </div>
+
+            <div class="main-weather">
+                <div class="temperature-area">
+                    <h2 class="temp">--°C</h2>
+                    <p class="description">Search for a city</p>
+                    <p class="feels-like">Feels like --°C</p>
+                </div>
+                <div class="weather-visual">
+                    <i class="fa-solid fa-cloud-sun weather-icon"></i>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-card">
+                    <span class="detail-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </span>
+                    <div>
+                        <p>Humidity</p>
+                        <h3 class="humidity">--%</h3>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </span>
+                    <div>
+                        <p>Wind Speed</p>
+                        <h3 class="wind">-- km/h</h3>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">
+                        <i class="fa-solid fa-temperature-half"></i>
+                    </span>
+                    <div>
+                        <p>Feels Like</p>
+                        <h3 class="feels-detail">--°C</h3>
+                    </div>
+                </div>
+            </div>
+
+            <p class="attribution">
+                Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+            </p>
+
+        </section>
+
+        <footer class="footer">
+            Built with HTML, CSS and JavaScript
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
